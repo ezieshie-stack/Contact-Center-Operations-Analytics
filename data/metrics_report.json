@@ -1,0 +1,54 @@
+{
+  "headline_kpis": {
+    "total_interactions": 100000,
+    "service_level_pct": 74.0,
+    "abandon_rate_pct": 10.9,
+    "avg_handle_time_s": 437.5,
+    "avg_speed_of_answer_s": 56.3
+  },
+  "forecast_backtest": {
+    "horizon_days": 21,
+    "train_days": 99,
+    "holt_winters": {
+      "mape_pct": 3.23,
+      "wape_pct": 2.95,
+      "rmse": 29.9,
+      "bias": -6.9
+    },
+    "seasonal_naive_baseline": {
+      "mape_pct": 4.17,
+      "wape_pct": 4.08,
+      "rmse": 40.8,
+      "bias": 9.4
+    },
+    "wape_improvement_vs_naive_pct": 27.7
+  },
+  "anomaly_detection": {
+    "tp": 4,
+    "fp": 21,
+    "fn": 0,
+    "precision": 0.16,
+    "recall": 1.0,
+    "f1": 0.276,
+    "false_alarm_rate_observed": 0.0461,
+    "false_alarm_rate_theoretical": 0.0228,
+    "evaluable_points": 460,
+    "note": "recall on injected incidents is the primary metric; extra flags are expected SPC false alarms at 2.0-sigma (~2.3% of normal points) and are routed to analyst review"
+  },
+  "data_quality_detection": {
+    "tp": 40,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "injected": 40,
+    "total_detected": 40
+  },
+  "kpi_reconciliation": {
+    "method_a_stored_flag": 0.7397,
+    "method_b_recomputed_from_raw": 0.7398,
+    "abs_variance": 9e-05,
+    "row_level_mismatches": 9
+  }
+}
