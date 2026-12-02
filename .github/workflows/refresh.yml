@@ -2,8 +2,7 @@ name: refresh-and-validate
 
 # Reporting automation: regenerate the dataset, recompute forecast / Erlang /
 # anomaly outputs, and enforce a data-quality gate. Runs daily and on every
-# push that changes the scripts. This is the "automated, validated" half of the
-# pipeline; Power BI Service scheduled refresh then pulls the landed CSVs.
+# push that changes the scripts, so every number in the report is re-checked.
 
 on:
   schedule:
