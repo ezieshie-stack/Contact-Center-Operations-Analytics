@@ -53,21 +53,21 @@ Reference for each queue: channel, target_service_level (0.80),
 target_answer_seconds (20).
 
 ## Derived / output tables (from the analytics scripts)
-- `forecast_daily.csv` — actual vs fitted vs forecast daily volume (forecast.py).
-- `staffing_by_hour.csv` — per date and hour: contacts, measured AHT, agents required
+- `forecast_daily.csv`: actual vs fitted vs forecast daily volume (forecast.py).
+- `staffing_by_hour.csv`: per date and hour: contacts, measured AHT, agents required
   (Erlang-C, 80/20), agents planned on the phones (on shift, not at lunch, after 15%
   shrinkage), staffing_gap (planned minus required) and modeled service level.
   History rows use actual contacts; forecast rows use the forecast (erlang.py).
-- `staffing_requirements.csv` — daily summary: total contacts, peak-hour contacts and
+- `staffing_requirements.csv`: daily summary: total contacts, peak-hour contacts and
   agents required, and short_hours (hours with planned below required) (erlang.py).
-- `schedule_what_if.csv` — average weekday by hour: agents and modeled service level
+- `schedule_what_if.csv`: average weekday by hour: agents and modeled service level
   under the current shift pattern vs the recommended one (schedule_what_if.py).
-- `anomaly_flags.csv` — per queue-day KPI control band + is_anomaly (anomaly.py).
-- `dq_issues.csv` — row-level data-quality violations (anomaly.py).
-- `ground_truth.json` — answer key of injected anomalies/DQ rows (validation only).
-- `metrics_report.json` / `METRICS.md` — validated metrics (validate.py).
+- `anomaly_flags.csv`: per queue-day KPI control band + is_anomaly (anomaly.py).
+- `dq_issues.csv`: row-level data-quality violations (anomaly.py).
+- `ground_truth.json`: answer key of injected anomalies/DQ rows (validation only).
+- `metrics_report.json` / `METRICS.md`: validated metrics (validate.py).
 
-## Reporting standards (KPI definitions — the single source of truth)
+## Reporting standards (KPI definitions, the single source of truth)
 - **Service Level** = answered within 20s / total **offered** (abandons count against SL).
 - **Abandonment Rate** = abandoned / offered.
 - **AHT** = mean(handle_seconds + acw_seconds) over **answered** contacts only.

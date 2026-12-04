@@ -2,7 +2,7 @@
 
 These are the actual mashup (M) queries for the model's ETL layer. In Power BI
 (Desktop or Service) open the Advanced Editor for each query and paste the
-matching script, or build them step-by-step from the UI — the M here documents
+matching script, or build them step-by-step from the UI. The M here documents
 exactly what each query does.
 
 A single query parameter, `DataFolder`, points at the folder holding the CSVs

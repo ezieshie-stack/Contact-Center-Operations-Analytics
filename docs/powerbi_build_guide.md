@@ -48,7 +48,7 @@ That proves the model reconciles to the validated numbers.
 - Bar: `Interactions Offered` by `queue`; donut by `channel`.
 
 **Page 2: Exceptions (anomalies and data quality)**
-- Matrix: `dim_date[date]` Ã— `queue` with `Abandonment Rate %`, `Abandon Upper Control Limit`, `Is Anomaly Day`.
+- Matrix: `dim_date[date]` by `queue` with `Abandonment Rate %`, `Abandon Upper Control Limit`, `Is Anomaly Day`.
 - Conditional formatting: red fill where `Is Anomaly Day = 1`.
 - Card and table for `Data Quality Issues` (drill to `dq_flag`).
 
