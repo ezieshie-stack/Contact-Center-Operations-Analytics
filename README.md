@@ -24,9 +24,10 @@ The center answered 74% of contacts within 20 seconds against an 80% target, and
 
 1. **Agreed one definition for every KPI** and wrote them down ([data dictionary](docs/data_dictionary.md)), so the
    report and the checks use the same rules.
-2. **Built the Power BI report:** a star-schema model, DAX measures, and two pages: an executive overview (KPIs and
-   daily service level against the 80% target) and a staffing page (agents needed vs scheduled by hour, current vs
-   recommended schedule).
+2. **Built the Power BI report:** a star-schema model, DAX measures, and four pages: an executive overview (KPIs and
+   daily service level against the 80% target), a staffing page (agents needed vs scheduled by hour, current vs
+   recommended schedule), an exceptions page (incident days and bad records) and a forecast page (contacts and
+   agents needed for the next 3 weeks).
 3. **Found where and why service fails** by breaking service level down by hour, day and queue, and comparing agents
    scheduled with agents needed each hour.
 4. **Modeled a fix and wrote it up for leadership,** with a two-week pilot plan ([findings memo](docs/FINDINGS.md)).
@@ -47,6 +48,18 @@ The center answered 74% of contacts within 20 seconds against an 80% target, and
 The staffing page at the top shows the staffing model for an average weekday. The model is optimistic (see Limits), so
 it puts noon at 84% while the center actually achieved 53% at noon on weekdays. Both agree on 4 to 5 pm, and the
 recommended schedule lifts every hour above 80% in the model.
+
+**Exceptions page.** 25 queue-days had abandonment above their normal range. Four of them are real incidents, one in
+each queue, where more than half of callers hung up (Intake 24 Feb 58.6%, Crisis 26 Mar 52.6%, General Support 15 Apr
+66.2%, General Chat 5 May 55.2%); the other 21 are smaller flags for a quick review. The page also lists the 40 bad
+records the checks caught (20 negative handle times, 20 missing).
+
+![Power BI exceptions page: daily abandonment by queue, flagged days and bad records](docs/screenshots/exceptions.png)
+
+**Forecast page.** Weekly contacts against the forecast, which predicts a slow rise of about 5 contacts a week; actual
+weeks stay within about 2% of it. For the next 3 weeks the busiest hour needs 19 agents on weekdays and 10 at weekends.
+
+![Power BI forecast page: weekly contacts vs forecast and agents needed for the next 3 weeks](docs/screenshots/forecast.png)
 
 ## Key decisions and why
 
