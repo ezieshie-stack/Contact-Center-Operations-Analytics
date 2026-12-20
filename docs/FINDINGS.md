@@ -39,7 +39,7 @@ needed (Erlang-C, 80% in 20 seconds, using our measured handle time). At 9 am we
 **3. The understaffed hours hold most of our lost callers.** Hours where planned agents fall below the requirement are
 about a third of all hours, but they account for 58% of abandoned contacts.
 
-**4. Two causes explain the gaps.**
+**4. Two contributing factors explain the gaps.**
 - Lunches cluster around noon, at the busiest time of day.
 - Half the agents start at 7 or 8 am and leave at 3 or 4 pm, while contacts stay high until about 6 pm.
 

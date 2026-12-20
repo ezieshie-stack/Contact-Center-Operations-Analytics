@@ -40,7 +40,7 @@ The center answered 74% of contacts within 20 seconds against an 80% target, and
 | Service fails at two predictable times | Weekdays: 53% at noon, 39 to 47% at 4 to 5 pm, then 73% at 6 pm and 60% at 7 pm, against 84 to 93% in the morning (recorded history) |
 | Planned hours exceed the modeled requirement, but not in the right hours | 202 agent-hours planned per weekday against 169 needed |
 | The gaps cost the most callers | Understaffed hours are a third of all hours but hold 58% of hang-ups |
-| Two causes | Lunches cluster at noon; half the agents leave at 3 to 4 pm while contacts stay high until 6 pm |
+| Two contributing factors | Lunches cluster at noon; half the agents leave at 3 to 4 pm while contacts stay high until 6 pm |
 | A feasible fix exists in the staffing model | Starts staggered every hour from 7 am to 1 pm, lunches off the peaks: hours below target go from 3 to 0 |
 
 ![Power BI executive overview: KPI cards and daily service level against the 80% target](docs/screenshots/executive_overview.png)
