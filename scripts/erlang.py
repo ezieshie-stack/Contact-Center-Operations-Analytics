@@ -118,7 +118,11 @@ def build_from_forecast(
     fc = pd.read_csv(forecast_csv, parse_dates=["date"])
     f = pd.read_csv(interactions_csv, parse_dates=["interaction_datetime"])
     f = f[f["handle_seconds"].isna() | (f["handle_seconds"] >= 0)]
-    aht = float(f.loc[f["answered"] == 1, "handle_seconds"].mean())
+    # Handle time for staffing is talk time plus after-call work: an agent is not
+    # free for the next contact until both are done. This matches the AHT measure
+    # in the report (METRICS.md).
+    ans = f[f["answered"] == 1]
+    aht = float((ans["handle_seconds"] + ans["acw_seconds"]).mean())
 
     f["date"] = f["interaction_datetime"].dt.strftime("%Y-%m-%d")
     f["hour"] = f["interaction_datetime"].dt.hour

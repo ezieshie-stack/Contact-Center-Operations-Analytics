@@ -25,8 +25,8 @@ TARGET_S = 20.0
 CURRENT = {"starts": {7: 0.25, 8: 0.25, 9: 0.15, 11: 0.20, 13: 0.15}, "lunch_after": (3, 4, 5), "avoid": ()}
 # Recommended: starts staggered every hour from 07:00 to 13:00 instead of bunched
 # at 07:00-08:00, and lunches kept out of the 12:00 and 16:00 hours where possible.
-# Found by searching start-time mixes (5% steps) for the one with no hour below
-# the 80/20 target, then the highest call-weighted service level.
+# This is one start-time mix that leaves no hour below the 80/20 target in this
+# model. It is a feasible schedule, not a proven best one.
 RECOMMENDED = {"starts": {7: 0.20, 8: 0.10, 9: 0.20, 10: 0.10, 11: 0.15, 12: 0.10, 13: 0.15},
                "lunch_after": (3, 4, 5), "avoid": (12, 16)}
 
