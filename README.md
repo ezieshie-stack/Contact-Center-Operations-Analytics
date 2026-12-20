@@ -1,6 +1,6 @@
 # Contact Center Operations Analytics: Why Service Fails at Noon and 4 PM
 
-A contact center was missing its service target while scheduling a third more agent-hours than it needed. I traced the
+A contact center was missing its service target while scheduling about a fifth more agent-hours than it needed. I traced the
 misses to when agents were scheduled, not how many, and modeled a new shift pattern that clears every weekday hour that
 missed target, with the same staff.
 
