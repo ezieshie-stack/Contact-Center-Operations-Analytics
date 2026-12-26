@@ -6,7 +6,10 @@ missed target, with the same staff.
 
 ![Power BI staffing page: agents needed vs scheduled by hour, and service level now vs recommended](docs/screenshots/staffing.png)
 
-**Report:** [Power BI report (PDF)](powerbi/ContactCenter_report.pdf) · [Power BI file](powerbi/ContactCenter.pbix)
+**Report:** [Power BI report (PDF)](powerbi/ContactCenter_report.pdf) · [Power BI file](powerbi/ContactCenter.pbix). The file opens in
+Power BI Desktop (free) with the data already loaded. To refresh it, set the `DataFolder` parameter (Transform data,
+Manage Parameters) to the folder holding the CSV files from [data/](data/).
+
 **Findings memo for leadership:** [docs/FINDINGS.md](docs/FINDINGS.md)
 
 | Service level | Abandonment | Where it fails | Cause | Fix |
